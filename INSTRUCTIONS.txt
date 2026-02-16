@@ -1,0 +1,9 @@
+READ THIS CAREFULLY
+
+1. Double-click the file named "UPLOAD_ASSIGNMENT.bat" in this folder.
+2. A black window will appear.
+3. It will try to upload your assignment to GitHub.
+4. If it asks for a username, type: anmolsingh0903
+5. If it asks for a password, type your GitHub Personal Access Token (or password).
+
+The AI Agent cannot do this step for you because it does not have your password!
