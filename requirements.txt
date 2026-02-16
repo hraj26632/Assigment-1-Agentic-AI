@@ -1,0 +1,9 @@
+sentence-transformers
+faiss-cpu
+transformers
+torch
+pypdf2
+numpy
+python-dotenv
+langchain
+langchain-text-splitters
